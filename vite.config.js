@@ -6,9 +6,11 @@ export default defineConfig({
     open: true,
   },
 
+  base: "/ClothSimulation/",
   build: {
     target: "esnext",
     outDir: "dist",
+
     rootDir: ".",
     sourcemap: false,
     emptyOutDir: true,
